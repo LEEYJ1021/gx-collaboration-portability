@@ -18,7 +18,7 @@ Replication materials for a holdout replication of publication-based collaborati
 9. [Notes on data collection](#9-notes-on-data-collection)
 10. [Scope conditions](#10-scope-conditions)
 11. [Not included](#11-not-included)
-12. [Citation and license](#12-citation-and-license)
+12. [license](#12-license)
 
 ---
 
