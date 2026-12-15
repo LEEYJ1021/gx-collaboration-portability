@@ -352,3 +352,22 @@ Results come from top-publishing, patent-holding firms and should not be applied
 
 No license file has been added yet. A common choice is MIT for the code and CC BY 4.0 for the derived data files. Choose a license before relying on reuse terms. The OpenAlex data are available under CC0; the underlying patent dataset (Jiang et al., 2024) is governed by its own terms.
 
+
+## 9. Supplementary analyses added after the main analysis (`supplement_teamsize/`)
+
+These checks on RQ1 were added after the main analysis and were not pre-specified; their criteria were fixed before each run. They do not change the deposited specification files or `HASHES.txt`.
+
+- Team-size controls (ln authors, ln institutions), burn-in and external-institution-only models (M0-M5): `teamsize_check.py`
+- Leave-one-firm-out and cross-sample homogeneity (Wald) tests: `step3_extras.py`
+- Entry rates by number of new partners (comparison and holdout only): `dose_outside.py`
+- Results: `results/`
+- Analysis input (derived): `data/papers_all.csv`
+
+Notes:
+- Cohort rows use the v1 entry definition (OR 2.18); the common simplified definition gives 1.96.
+- Entry is undefined in the first block, so analysis samples are 8,351 / 6,668 / 2,782 papers.
+- The column `np_n` (number of new partners) is filled for the comparison and holdout rows only; it is empty for cohort rows.
+- One stored holdout group (Nissan Chemical Corporation, I4210112703) is absent from `outside_firms_final.csv` and was restored by institution identifier in `prep_outside.py`; this reproduces 3,678 records and OR 2.58. Daido Metal has no record in the analysis samples.
+- In the comparison and holdout samples, `n_inst` excludes only the group's own institutions; in the cohort it excludes all firm institutions.
+- Interaction p-values indicate no detected difference, not equivalence.
+- Run the scripts from inside `supplement_teamsize/`. `prep_cohort.py` and `prep_outside.py` read files from the original working folder (`oa_out/`, `oa_inst_map.csv`) and are provided for documentation; `data/papers_all.csv` is their output.

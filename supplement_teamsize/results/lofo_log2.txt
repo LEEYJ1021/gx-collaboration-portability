@@ -1,0 +1,11 @@
+
+[Leave-one-firm-out summary]
+holdout    M0                               full 2.58 [1.86,3.59] | OR range 2.46(Toshiba Energy Systems & Solutions Corporation) - 2.92(Meiji) | lowest CI lower bound 1.73 | drops with lower bound<=1: 0/39
+holdout    M1 +ln(authors)                  full 2.65 [1.94,3.62] | OR range 2.48(Toshiba Energy Systems & Solutions Corporation) - 2.92(Meiji) | lowest CI lower bound 1.80 | drops with lower bound<=1: 0/39
+holdout    M5 external-inst papers +both    full 2.79 [1.85,4.20] | OR range 2.53(Toshiba Energy Systems & Solutions Corporation) - 3.25(Meiji) | lowest CI lower bound 1.70 | drops with lower bound<=1: 0/39
+comparison M0                               full 2.26 [1.88,2.72] | OR range 2.19(JEOL) - 2.32(Sumitomo Chemical) | lowest CI lower bound 1.83 | drops with lower bound<=1: 0/40
+comparison M1 +ln(authors)                  full 2.61 [2.15,3.16] | OR range 2.50(Sekisui Chemical) - 2.69(Panasonic群) | lowest CI lower bound 2.10 | drops with lower bound<=1: 0/40
+comparison M5 external-inst papers +both    full 2.78 [2.22,3.47] | OR range 2.65(Sekisui Chemical) - 2.88(Sumitomo Chemical) | lowest CI lower bound 2.16 | drops with lower bound<=1: 0/40
+cohort     M0                               full 2.18 [1.82,2.61] | OR range 2.11(島津製作所) - 2.27(トヨタ自動車) | lowest CI lower bound 1.77 | drops with lower bound<=1: 0/65
+cohort     M1 +ln(authors)                  full 2.64 [2.15,3.25] | OR range 2.57(島津製作所) - 2.77(日産自動車) | lowest CI lower bound 2.09 | drops with lower bound<=1: 0/65
+cohort     M5 external-inst papers +both    full 3.20 [2.43,4.22] | OR range 3.06(島津製作所) - 3.48(日産自動車) | lowest CI lower bound 2.34 | drops with lower bound<=1: 0/63

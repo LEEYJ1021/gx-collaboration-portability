@@ -6,3 +6,6 @@ __pycache__/
 .env
 oa_out/cache/
 oa_out/works_raw.jsonl
+.venv/
+__pycache__/
+*.bak

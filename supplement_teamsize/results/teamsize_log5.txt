@@ -1,0 +1,37 @@
+
+== sample: cohort (n=8351) ==
+corr(newp, ln_auth) = 0.301 ; corr(newp, ln_inst) = 0.528
+
+== sample: comparison (n=6668) ==
+corr(newp, ln_auth) = 0.288 ; corr(newp, ln_inst) = 0.577
+
+== sample: holdout (n=2782) ==
+corr(newp, ln_auth) = 0.319 ; corr(newp, ln_inst) = 0.556
+
+     sample                                              model    n  firms    OR  ci_low  ci_high     p     pp  observed  null_mean  null_sd
+    cohort                      M0 baseline (as in main text) 8351   65.0 2.177   1.819    2.606 0.000    NaN       NaN        NaN      NaN
+    cohort                                   M1 + ln(authors) 8351   65.0 2.644   2.151    3.250 0.000    NaN       NaN        NaN      NaN
+    cohort                              M2 + ln(institutions) 8351   65.0 3.017   2.372    3.836 0.000    NaN       NaN        NaN      NaN
+    cohort                                          M3 + both 8351   65.0 3.067   2.402    3.916 0.000    NaN       NaN        NaN      NaN
+    cohort               M4 drop first block (burn-in) + both 5209   62.0 3.083   2.328    4.082 0.000    NaN       NaN        NaN      NaN
+    cohort M5 only papers with an external institution + both 5071   63.0 3.204   2.431    4.222 0.000    NaN       NaN        NaN      NaN
+    cohort                         M6 firm-FE LPM + both (pp) 8351   65.0   NaN   5.110   15.831 0.000 10.470       NaN        NaN      NaN
+    cohort  Permutation (within firm x block x team-size bin) 8351    NaN   NaN     NaN      NaN 0.000    NaN     455.0    354.266   10.762
+comparison                      M0 baseline (as in main text) 6668   40.0 2.259   1.877    2.719 0.000    NaN       NaN        NaN      NaN
+comparison                                   M1 + ln(authors) 6668   40.0 2.607   2.150    3.160 0.000    NaN       NaN        NaN      NaN
+comparison                              M2 + ln(institutions) 6668   40.0 2.858   2.273    3.594 0.000    NaN       NaN        NaN      NaN
+comparison                                          M3 + both 6668   40.0 2.858   2.267    3.603 0.000    NaN       NaN        NaN      NaN
+comparison               M4 drop first block (burn-in) + both 3950   39.0 2.374   1.721    3.273 0.000    NaN       NaN        NaN      NaN
+comparison M5 only papers with an external institution + both 5082   40.0 2.777   2.220    3.474 0.000    NaN       NaN        NaN      NaN
+comparison                         M6 firm-FE LPM + both (pp) 6668   40.0   NaN  10.419   18.886 0.000 14.653       NaN        NaN      NaN
+comparison  Permutation (within firm x block x team-size bin) 6668    NaN   NaN     NaN      NaN 0.000    NaN     738.0    605.519   12.263
+   holdout                      M0 baseline (as in main text) 2782   39.0 2.580   1.855    3.587 0.000    NaN       NaN        NaN      NaN
+   holdout                                   M1 + ln(authors) 2782   39.0 2.652   1.941    3.623 0.000    NaN       NaN        NaN      NaN
+   holdout                              M2 + ln(institutions) 2782   39.0 2.813   1.822    4.344 0.000    NaN       NaN        NaN      NaN
+   holdout                                          M3 + both 2782   39.0 2.812   1.818    4.351 0.000    NaN       NaN        NaN      NaN
+   holdout               M4 drop first block (burn-in) + both 1669   39.0 2.613   1.439    4.746 0.002    NaN       NaN        NaN      NaN
+   holdout M5 only papers with an external institution + both 2276   39.0 2.789   1.853    4.198 0.000    NaN       NaN        NaN      NaN
+   holdout                         M6 firm-FE LPM + both (pp) 2782   39.0   NaN   7.805   23.646 0.000 15.726       NaN        NaN      NaN
+   holdout  Permutation (within firm x block x team-size bin) 2782    NaN   NaN     NaN      NaN 0.000    NaN     459.0    403.840    8.237
+
+Saved: teamsize_out/results.csv

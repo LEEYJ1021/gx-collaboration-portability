@@ -1,0 +1,6 @@
+
+[Cross-sample homogeneity of new-partner OR] (cohort entry = v1 definition in this file)
+M0                               3-sample Wald p = 0.742 | comparison vs holdout interaction p = 0.482 (log-OR diff +0.13)
+M1 +ln(authors)                  3-sample Wald p = 0.690 | comparison vs holdout interaction p = 0.453 (log-OR diff +0.14)
+M5 external-inst papers +both    3-sample Wald p = 0.441 | comparison vs holdout interaction p = 0.834 (log-OR diff +0.05)
+p > 0.05 means 'no evidence of difference', not equivalence.
