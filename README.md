@@ -412,8 +412,6 @@ A confirmatory holdout (firm ranks 81–120), cohorts from other countries and f
 
 ---
 
-## 12. Citation and license
-
-**Citation.** [Add the paper reference and the archive DOI (e.g. Zenodo) once available.]
+## 12. license
 
 **License.** No license file has been added yet. A common choice is MIT for the code and CC BY 4.0 for the derived data files; choose one before relying on reuse terms. OpenAlex data are available under CC0; the underlying patent dataset (Jiang et al., 2024) is governed by its own terms.
