@@ -256,6 +256,11 @@ gx-collaboration-portability/
 - **Contributing groups.** Daido Metal belongs to the stored list but has papers only in the first block, where entry is undefined, so 39 holdout groups contribute to the entry models (Supplementary Material, Section S3.2).
 - Frame counts are reproduced by `code23_setup.py`.
 
+**Full references for the patent data**
+
+- Article: Jiang, J., Zhao, Y. and Feng, J. (2024) ‘A Data Set of Japanese Corporates’ Green Transformation Technologies Patents’, *F1000Research*, 13: 288. https://doi.org/10.12688/f1000research.147798.1
+- Data set: Jiang, J. (2024) *Japanese Corporates GX Patents* (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/jnxh2zzynv.2
+
 ---
 
 ## 6. Requirements and reproduction
