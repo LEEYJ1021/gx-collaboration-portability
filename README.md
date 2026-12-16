@@ -4,7 +4,7 @@
 ![data](https://img.shields.io/badge/data-OpenAlex%20%2B%20JPO%20GX%20patents-green)
 ![hashes](https://img.shields.io/badge/specification%20hashes-verified-brightgreen)
 
-Replication materials for *Can research-collaboration indicators be reused when the monitored firm list changes? Evidence from Japan’s green-transformation research landscape*, a sample-separated assessment of publication-based collaboration indicators using OpenAlex records of Japanese firms in green-transformation (GX) related research, 2006–2024.
+Replication materials for *Do collaboration indicators travel across firm lists? Replication evidence from Japanese corporate research*, a sample-separated assessment of publication-based collaboration indicators using OpenAlex records of Japanese firms in green-transformation (GX) related research, 2006–2024.
 
 **Contents**
 1. [Study overview](#1-study-overview)
